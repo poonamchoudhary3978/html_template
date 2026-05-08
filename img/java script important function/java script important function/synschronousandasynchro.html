@@ -1,0 +1,23 @@
+<script>
+ const test =() => 
+ {
+     console.log("started");
+	 let start=new Date().getTime();
+	//while((new Date().getTime()-start)<5000);
+	 setTimeout(()=>{ console.log("end");},5000);	 
+ };
+  let btn=document.getElementById("btn");
+ btn=addEventListener('click',test);
+</script>
+<button id="btn">click</button>
+<form>
+   <p>
+      <label>User name</label>
+	  <input type="text">
+   </p>
+   <p>
+      <label>User pass</label>
+	  <input type="text">
+   </p>
+   <input type="submit">
+</form>

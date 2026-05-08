@@ -1,0 +1,32 @@
+<script>
+//Synchronous 
+/*
+function msg2(){
+
+   console.log("<br> This is msg2 function");
+}
+function msg1()
+{   
+    console.log("<br> This is msg1 function start");
+     msg2();
+    console.log("<br> This is msg1 function end");
+}
+msg1();  
+*/
+
+//Asynchronous 
+
+function test2(){
+  setTimeout(()=>{
+ console.log("<br> This is msg2 function");
+  },3000); 
+};
+function test1()
+{  
+   console.log("<br> This is msg1 function start");
+     test2();
+   console.log("<br> This is msg1 function end");
+}
+test1();  
+
+</script>

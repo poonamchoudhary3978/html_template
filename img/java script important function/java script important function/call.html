@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+</head>
+<body>
+
+<script> 
+var geeks = { 
+name : "ABC", 
+printFunc: function(x,y){ 
+   document.write(this.name+" "+x+" "+y);} 
+ } 
+  
+    var geeks3 = { 
+name : "IrrJK"
+
+} 
+ var sort=geeks.printFunc.call(geeks3,"dewas1","bhopal"); 
+  //var sort=geeks.printFunc("dewas1","bhopal"); 
+    
+  sort();
+
+</script> 
+
+</body>
+</html>

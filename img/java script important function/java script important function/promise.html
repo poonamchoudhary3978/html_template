@@ -1,0 +1,26 @@
+<script>
+let p1 = new Promise(function(myResolve, myReject) {
+       console.log("promise is pending  ");
+  setTimeout(function() {   
+     myResolve(true); 
+	// myReject(new Error("I am an Error"));  
+  }, 10000);
+  
+});   
+let p2 = new Promise(function(myResolve, myReject) {
+       console.log("promise is pending  ");
+  setTimeout(function() {   
+	 myReject(new Error("I am an Error"));  
+  }, 10000);
+  
+});   
+
+//console.log(p1);
+p1.then(function(value){
+   document.write(value);
+ })
+//console.log(p1);
+p2.catch(function(error){
+   document.write("<br>Some error occured in p2");
+ })
+</script>

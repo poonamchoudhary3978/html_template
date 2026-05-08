@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+</head>
+<body>
+
+<script> 
+var geeks = { 
+name : "ABC", 
+printFunc: function(x,y){ 
+   document.write(this.name+" "+x+" "+y);} 
+ } 
+
+  var arg=["dewas","bhopal"];
+
+  var obj={name:"xyz"};
+  var sort=geeks.printFunc.apply(obj,arg); 
+
+  sort();
+
+</script> 
+
+</body>
+</html>

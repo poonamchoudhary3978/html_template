@@ -1,0 +1,8 @@
+<p id="demo"></p>
+<script>
+// 
+var obj ={fname:"jay",lname:"choudhary",fullname:function(){ return this.fname+" "+this.lname}};
+var obj2={fname:"ravi",lname:"patel"};
+
+document.getElementById("demo").innerHTML=obj.fullname.call(obj2);
+</script>  

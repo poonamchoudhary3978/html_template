@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+</head>
+<body>
+
+<script> 
+var geeks = { 
+name : "ABC", 
+printFunc: function(){ 
+   document.write(this.name+"<br>");
+   } 
+   } 
+     
+	 //object geeks3 
+  var geeks3 = { 
+name : "IJK", 
+article: "C#" 
+} 
+   var cips=geeks.printFunc.bind(geeks);
+  
+  cips();
+
+
+  var sort=geeks.printFunc.bind(geeks3); 
+  
+  sort();
+</script> 
+
+</body>
+</html>
